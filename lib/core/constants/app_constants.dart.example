@@ -1,0 +1,49 @@
+/// 예시용 상수 정의 파일입니다.
+///
+/// - 이 파일에는 실제 키 값이 들어가지 않습니다.
+/// - 다른 개발자와는 이 파일만 공유하고,
+///   각자 `app_constants.dart`를 복사해서 자신의 키를 직접 채워 넣도록 합니다.
+/// - 실제 프로젝트에서는 이 파일을 바탕으로
+///   `lib/core/constants/app_constants.dart`를 생성해 사용합니다.
+class AppConstants {
+  AppConstants._();
+
+  /// Firestore 경로에 사용할 앱 고유 ID
+  ///
+  /// - 모든 경로는 아래 규칙을 따릅니다.
+  ///   - 공용 데이터: `/artifacts/{appId}/public/data/{collectionName}`
+  ///   - 사용자 데이터: `/artifacts/{appId}/users/{userId}/{collectionName}`
+  /// - 예제에서는 기본값을 고정해 두고, 필요시 수정해서 사용합니다.
+  static const String appId = 'parents_timecapsule';
+
+  // ImgBB 이미지 업로드 API 키 (실제 값은 개발자가 직접 입력)
+  static const String imgbbApiKey = '';
+
+  // Google Gemini API 키 (실제 값은 개발자가 직접 입력)
+  static const String geminiApiKey = '';
+
+  // Cloudflare R2 계정 ID
+  static const String cloudflareR2AccountId = '';
+
+  // Cloudflare R2 Access Key ID
+  static const String cloudflareR2AccessKeyId = '';
+
+  // Cloudflare R2 Secret Access Key
+  static const String cloudflareR2SecretAccessKey = '';
+
+  // Cloudflare R2 S3 호환 엔드포인트 URL
+  static const String cloudflareR2S3Endpoint = '';
+
+  // Cloudflare R2에서 사용할 버킷 이름
+  static const String cloudflareR2BucketName = '';
+
+  // 카카오 Native App Key (예: 'xxxxxxxxxxxxxxxxxxxx')
+  static const String kakaoNativeAppKey = '';
+
+  // Apple Team ID (예: 'ABCD1234EF')
+  static const String appleTeamId = '';
+
+  // Android SHA-1 서명 값 (예: 'AA:BB:CC:...')
+  static const String androidSha1 = '';
+}
+

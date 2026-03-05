@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "941688589201",
+    "project_id": "parents-timecapsule",
+    "storage_bucket": "parents-timecapsule.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:941688589201:android:101520f68a1526c82aa830",
+        "android_client_info": {
+          "package_name": "com.example.parents_timecapsule"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "941688589201-qigjt99ajoa9vmrvl6gkdhi5j8s4gnus.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdtN5ui9zDvpEf5GVZBci3rxBIa6yeoiE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "941688589201-qigjt99ajoa9vmrvl6gkdhi5j8s4gnus.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "941688589201-lgpnkj1r7tca0v6ilugqi2db204evcin.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.teamcapsule.momdadcapsule"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:941688589201:android:99e33876843a7f822aa830",
+        "android_client_info": {
+          "package_name": "com.teamcapsule.momdadcapsule"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "941688589201-92jpu88pkcj8b5k7dtoqer7ah1evkn53.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.teamcapsule.momdadcapsule",
+            "certificate_hash": "60d987adc8ac364a6f4d0ca59d0558a68b547f81"
+          }
+        },
+        {
+          "client_id": "941688589201-qigjt99ajoa9vmrvl6gkdhi5j8s4gnus.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdtN5ui9zDvpEf5GVZBci3rxBIa6yeoiE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "941688589201-qigjt99ajoa9vmrvl6gkdhi5j8s4gnus.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "941688589201-lgpnkj1r7tca0v6ilugqi2db204evcin.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.teamcapsule.momdadcapsule"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
